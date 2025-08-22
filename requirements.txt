@@ -1,0 +1,4 @@
+pyserial
+opencv-python
+numpy
+RPi.GPIO # GPIO library for Raspberry Pi
